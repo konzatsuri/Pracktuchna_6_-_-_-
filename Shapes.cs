@@ -2,7 +2,7 @@ using System;
 
 namespace StudentGroupManagement
 {
-    public class Circle : Shape
+    public class Circle : Shape, IResizable
     {
         public double Radius { get; set; }
 
@@ -25,9 +25,14 @@ namespace StudentGroupManagement
         {
             return $"A round shape with radius {Radius:F2}";
         }
+
+        public void Resize(double factor)
+        {
+            Radius *= factor;
+        }
     }
 
-    public class Rectangle : Shape
+    public class Rectangle : Shape, IResizable
     {
         public double Width { get; set; }
         public double Height { get; set; }
@@ -58,6 +63,12 @@ namespace StudentGroupManagement
         {
             return $"A quadrilateral with width {Width:F2} and height {Height:F2}";
         }
+
+        public void Resize(double factor)
+        {
+            Width *= factor;
+            Height *= factor;
+        }
     }
 
     public class Square : Rectangle
@@ -74,7 +85,7 @@ namespace StudentGroupManagement
         }
     }
 
-    public class Triangle : Shape
+    public class Triangle : Shape, IResizable
     {
         public double SideA { get; set; }
         public double SideB { get; set; }
@@ -101,6 +112,13 @@ namespace StudentGroupManagement
         public override string GetDescription()
         {
             return $"A polygon with three sides: {SideA:F2}, {SideB:F2}, {SideC:F2}";
+        }
+
+        public void Resize(double factor)
+        {
+            SideA *= factor;
+            SideB *= factor;
+            SideC *= factor;
         }
     }
 }

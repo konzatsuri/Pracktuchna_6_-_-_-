@@ -2,7 +2,7 @@ using System;
 
 namespace StudentGroupManagement
 {
-    public abstract class Shape
+    public abstract class Shape : IDrawable, IPrintable
     {
         public string Name { get; set; }
         public string Color { get; set; }
@@ -24,6 +24,16 @@ namespace StudentGroupManagement
         }
 
         public abstract string GetDescription();
+
+        public virtual void Draw()
+        {
+            Console.WriteLine($"[Drawing Simulation] {Name} ({Color}) at (x,y)");
+        }
+
+        public virtual string GetPrintInfo()
+        {
+            return $"[Printable Info] {GetDescription()} - Area: {CalculateArea():F2}";
+        }
 
         public override string ToString()
         {
