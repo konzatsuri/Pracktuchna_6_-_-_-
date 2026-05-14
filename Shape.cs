@@ -1,7 +1,6 @@
 using System;
 
-namespace StudentGroupManagement
-{
+namespace StudentGroupManagement2;
     public abstract class Shape : IDrawable, IPrintable
     {
         public string Name { get; set; }
@@ -40,4 +39,3 @@ namespace StudentGroupManagement
             return $"{Name} ({Color}) - Area: {CalculateArea():F2}, Perimeter: {CalculatePerimeter():F2}";
         }
     }
-}

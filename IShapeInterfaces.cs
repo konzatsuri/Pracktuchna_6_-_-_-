@@ -1,17 +1,16 @@
-namespace StudentGroupManagement
+namespace StudentGroupManagement2;
+
+public interface IResizable
 {
-    public interface IResizable
-    {
-        void Resize(double factor);
-    }
+    void Resize(double factor);
+}
 
-    public interface IDrawable
-    {
-        void Draw();
-    }
+public interface IDrawable
+{
+    void Draw();
+}
 
-    public interface IPrintable
-    {
-        string GetPrintInfo();
-    }
+public interface IPrintable
+{
+    string GetPrintInfo();
 }

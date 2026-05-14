@@ -1,7 +1,6 @@
 using System;
 
-namespace StudentGroupManagement
-{
+namespace StudentGroupManagement2;
     public class Circle : Shape, IResizable
     {
         public double Radius { get; set; }
@@ -121,4 +120,3 @@ namespace StudentGroupManagement
             SideC *= factor;
         }
     }
-}
